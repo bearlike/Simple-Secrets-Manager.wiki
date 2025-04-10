@@ -1,5 +1,3 @@
-# First-Time Usage
-
 ## Overview
 
 Simple Secrets Manager is a lightweight secrets management service designed for small-scale setups and homelabs. It provides secure storage and retrieval of secrets with minimal resource utilization.
